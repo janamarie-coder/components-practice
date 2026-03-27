@@ -30,7 +30,7 @@ function PersonCard({ name, age, occupation, achievement }) {
       <h2>{name}</h2>
       <p>Age: {age}</p>
       <p>Occupation: {occupation}</p>
-      <button onClick={handleAchievement}>Show Achievement</button>
+      <Button text="Show Achievement" onClick={handleAchievement} />
       {/* if showAchievement is true, show the AchievementCard - if false, show nothing */}
       {showAchievement && <AchievementCard achievement={achievement} />}
     </div>
